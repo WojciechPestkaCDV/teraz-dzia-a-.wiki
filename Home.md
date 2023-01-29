@@ -51,11 +51,24 @@ W tym przykładzie tworzone są różne typy gier, jak gry na PC czy na konsole.
 
 Każdy z nich definiuje enumerację określającą typ urządzenia lub gry wykorzystywany w pliku **ItemsExtensions.cs.**
 
-4.5. Folder **interfaces **zawiera dwa pliki tworzące interfejsy:
-w pliku **ICategory **znajduje się interfejs **ICategory** definiuje dwie metody:
+4.5. Folder **interfaces** zawiera dwa pliki tworzące interfejsy:
+w pliku **ICategory** znajduje się interfejs **ICategory** definiuje dwie metody:
 
 * `"GetProductFromAtIndex(Index index)"` - która ma zwracać produkt na podanym indeksie.
 * `"DisplayProducts()"` - która ma wyświetlać produkty.
+
+4.6. W pliku **IProduct** znajduje się interfejs "IProduct" definiuje trzy elementy:
+
+* Właściwość `"Name"` z get i set, która pozwala na uzyskanie i ustawienie nazwy produktu.
+* Właściwość `"Price"` z get i set, która pozwala na uzyskanie i ustawienie ceny produktu.
+* Metodę `"DisplayProduct(int number)"` - która ma wyświetlić dane produktu.
+
+4.7. Folder Models zawiera trzy podfoldery: 
+
+* **Catergories** w którym znajdują się **ElecetronicCategory.cs** zawierający klasę "ElectronicCategory", która jest implementacją interfejsu **ICategory**. Klasa ta zawiera listę produktów "Products", metodę "GetProductFromAtIndex" do pobierania produktu z listy na podstawie indeksu, metodę "RemoveProductAtIndex" do usuwania produktu z listy na podstawie indeksu, i metodę "DisplayProducts" do wyświetlania produktów z listy.
+
+* GameCategory.cs zawierający klasę "GameCategory" z interfejsem "ICategory". Klasa ta reprezentuje kategorię produktów żywnościowych, składającą się z listy produktów. Zawiera ona metody wyświetlające produkty DisplayProducts(), usuwające produkty na podstawie indeksu RemoveProductAtIndex(Index index), oraz pozwalającą na pobranie produktu na podstawie indeksu GetProductFromAtIndex(Index index).
+
 
 
 
