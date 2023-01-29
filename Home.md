@@ -44,13 +44,18 @@ W tym przykładzie tworzone są różne typy gier, jak gry na PC czy na konsole.
 
 4.4 Folder **Types** w którym znajdują się pliki 
 
-*  ComputerType.cs
-*  GameType.cs
-*  GameTypePC.cs
-*  ReceiptType.cs
+*  `ComputerType.cs`
+*  `GameType.cs`
+*  `GameTypePC.cs`
+*  `ReceiptType.cs`
 
 Każdy z nich definiuje enumerację określającą typ urządzenia lub gry wykorzystywany w pliku **ItemsExtensions.cs.**
 
+4.5. Folder **interfaces **zawiera dwa pliki tworzące interfejsy:
+w pliku **ICategory **znajduje się interfejs **ICategory** definiuje dwie metody:
+
+* `"GetProductFromAtIndex(Index index)"` - która ma zwracać produkt na podanym indeksie.
+* `"DisplayProducts()"` - która ma wyświetlać produkty.
 
 
 
