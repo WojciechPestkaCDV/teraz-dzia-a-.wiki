@@ -31,6 +31,16 @@
 * `Console.WriteLine("9. Change role to shop customer");`
 
 
+Budowa Programu:
+
+Extensions w środku znajduje się tylko plik **ItemsExtensions.cs** w którym znajdują się wszystkie produkty z naszego sklepu, jest podzielony na dwa najważniejsze segmenty. 
+
+
+Pierwsza zawiera instancję kategorii **"ElectronicCategory"** z nazwą **"items.Electronic"**, w którym jest lista "Products" utworzona z klas **"Models.Product"**, zawierająca elementy typu** "ComputerProduct"** oraz **"HeadphoneProduct"**. Lista zawiera przykładowe produkty zdefiniowane za pomocą konstruktorów klas podrzędnych i parametrów, takich jak nazwa produktu, cena, typ komputera lub czy posiada bezprzewodowy dostęp.
+
+instancję kategorii "GameCategory" z nazwą **"items.Games"**, w którym jest lista **"Products**" z elementami typu **"Product"** w tej kategorii.
+Jest to lista produktów z kategorii gier. Lista zawiera produkty zdefiniowane za pomocą konstruktora klas podrzędnych **"GameProductPC"** oraz **"GameProductConsole"** i przyjmuje parametry takie jak nazwa produktu, cena, data premiery oraz typ gry (RTS, Survival itp)
+W tym przykładzie tworzone są różne typy gier, jak gry na PC czy na konsole.
 
 
 
