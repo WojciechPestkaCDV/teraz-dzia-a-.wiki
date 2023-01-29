@@ -4,20 +4,31 @@
 
 3. Plik Customer.cs wyświetla podstawowy panel wyboru dla klienta z następującym wyborem:
   	
- `* > Console.WriteLine("Hello customer! What would you like to do?");`
+*  `Console.WriteLine("Hello customer! What would you like to do?");`
 
- `* > Console.WriteLine("1. Show assortment in category Electronics.");`
+*  `Console.WriteLine("1. Show assortment in category Electronics.");`
 
- `* > Console.WriteLine("2. Show the assortment in the Food category.");`
+*  `Console.WriteLine("2. Show the assortment in the Food category.");`
 
- `* > Console.WriteLine("3. Go to payment");`
+*  `Console.WriteLine("3. Go to payment");`
 
- `* > Console.WriteLine("4. Edit your shopping list");`
+*  `Console.WriteLine("4. Edit your shopping list");`
 
- `* > Console.WriteLine("5. Exit the store");`
+*  `Console.WriteLine("5. Exit the store");`
 
- `* > Console.WriteLine("9. Change the role to shop owner")`
+*  `Console.WriteLine("9. Change the role to shop owner")`
 
+3. Plik Owner.cs wyświetla podstawowy panel wyboru dla klienta z następującym wyborem: 
+
+* `Console.WriteLine("Welcome to your store! What would you like to do?");`
+
+* `Console.WriteLine("1. Edit assortment.");`
+
+* `Console.WriteLine("2. Check your bills");`
+
+* `Console.WriteLine("3. Exit the store.");`
+
+* `Console.WriteLine("9. Change role to shop customer");`
 
 
 
