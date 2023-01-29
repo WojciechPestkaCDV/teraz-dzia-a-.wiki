@@ -2,7 +2,7 @@
 
 2. W program.cs znajduje się “IF” który sprawdza co wybraliśmy i jeśli wybraliśmy 0 ( w tym przypadku uruchomi panel klienta przechodząc do pliku **Customer.c**s ) czy wybraliśmy 1 ( w tym przypadku uruchomi panel właściciela przechodząc do pliku **Owner.cs** ). 
 
-3. Plik Customer.cs wyświetla podstawowy panel wyboru dla klienta z następującym wyborem:
+3. Plik **Customer.cs** wyświetla podstawowy panel wyboru dla klienta z następującym wyborem:
   	
 *  `Console.WriteLine("Hello customer! What would you like to do?");`
 
@@ -18,7 +18,7 @@
 
 *  `Console.WriteLine("9. Change the role to shop owner")`
 
-3. Plik Owner.cs wyświetla podstawowy panel wyboru dla klienta z następującym wyborem: 
+3. **Plik Owner.cs** wyświetla podstawowy panel wyboru dla klienta z następującym wyborem: 
 
 * `Console.WriteLine("Welcome to your store! What would you like to do?");`
 
