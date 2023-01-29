@@ -42,6 +42,15 @@
 Jest to lista produktów z kategorii gier. Lista zawiera produkty zdefiniowane za pomocą konstruktora klas podrzędnych **"GameProductPC"** oraz **"GameProductConsole"** i przyjmuje parametry takie jak nazwa produktu, cena, data premiery oraz typ gry (RTS, Survival itp)
 W tym przykładzie tworzone są różne typy gier, jak gry na PC czy na konsole.
 
+4.4 Folder **Types** w którym znajdują się pliki 
+
+*** ComputerType.cs**
+*** GameType.cs**
+*** GameTypePC.cs**
+*** ReceiptType.cs**
+
+Każdy z nich definiuje enumerację określającą typ urządzenia lub gry wykorzystywany w pliku **ItemsExtensions.cs.**
+
 
 
 
