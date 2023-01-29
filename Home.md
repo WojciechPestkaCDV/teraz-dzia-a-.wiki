@@ -1,3 +1,5 @@
+Nasz kod jest ekwiwalentem wody święconej 
+
 https://www.youtube.com/watch?v=gfkTfcpWqAY&ab_channel=ProgrammingwithMosh
 
 https://www.youtube.com/watch?v=-ETZ0nOCU14&ab_channel=MikeDane
