@@ -2,7 +2,7 @@
 
 2. W program.cs znajduje się “IF” który sprawdza co wybraliśmy i jeśli wybraliśmy 0 ( w tym przypadku uruchomi panel klienta przechodząc do pliku **Customer.c**s ) czy wybraliśmy 1 ( w tym przypadku uruchomi panel właściciela przechodząc do pliku **Owner.cs** ). 
 
-3. Plik **Customer.cs** wyświetla podstawowy panel wyboru dla klienta z następującym wyborem:
+3.1. Plik **Customer.cs** wyświetla podstawowy panel wyboru dla klienta z następującym wyborem:
   	
 *  `Console.WriteLine("Hello customer! What would you like to do?");`
 
@@ -18,7 +18,7 @@
 
 *  `Console.WriteLine("9. Change the role to shop owner")`
 
-3. **Plik Owner.cs** wyświetla podstawowy panel wyboru dla klienta z następującym wyborem: 
+3.2. **Plik Owner.cs** wyświetla podstawowy panel wyboru dla klienta z następującym wyborem: 
 
 * `Console.WriteLine("Welcome to your store! What would you like to do?");`
 
@@ -31,14 +31,14 @@
 * `Console.WriteLine("9. Change role to shop customer");`
 
 
-Budowa Programu:
+4. Budowa Programu:
 
-Extensions w środku znajduje się tylko plik **ItemsExtensions.cs** w którym znajdują się wszystkie produkty z naszego sklepu, jest podzielony na dwa najważniejsze segmenty. 
+4.1. Extensions w środku znajduje się tylko plik **ItemsExtensions.cs** w którym znajdują się wszystkie produkty z naszego sklepu, jest podzielony na dwa najważniejsze segmenty. 
 
 
-Pierwsza zawiera instancję kategorii **"ElectronicCategory"** z nazwą **"items.Electronic"**, w którym jest lista "Products" utworzona z klas **"Models.Product"**, zawierająca elementy typu** "ComputerProduct"** oraz **"HeadphoneProduct"**. Lista zawiera przykładowe produkty zdefiniowane za pomocą konstruktorów klas podrzędnych i parametrów, takich jak nazwa produktu, cena, typ komputera lub czy posiada bezprzewodowy dostęp.
+4.2. Pierwszy zawiera instancję kategorii **"ElectronicCategory"** z nazwą **"items.Electronic"**, w którym jest lista "Products" utworzona z klas **"Models.Product"**, zawierająca elementy typu** "ComputerProduct"** oraz **"HeadphoneProduct"**. Lista zawiera przykładowe produkty zdefiniowane za pomocą konstruktorów klas podrzędnych i parametrów, takich jak nazwa produktu, cena, typ komputera lub czy posiada bezprzewodowy dostęp.
 
-instancję kategorii "GameCategory" z nazwą **"items.Games"**, w którym jest lista **"Products**" z elementami typu **"Product"** w tej kategorii.
+4.3. Instancję kategorii "GameCategory" z nazwą **"items.Games"**, w którym jest lista **"Products**" z elementami typu **"Product"** w tej kategorii.
 Jest to lista produktów z kategorii gier. Lista zawiera produkty zdefiniowane za pomocą konstruktora klas podrzędnych **"GameProductPC"** oraz **"GameProductConsole"** i przyjmuje parametry takie jak nazwa produktu, cena, data premiery oraz typ gry (RTS, Survival itp)
 W tym przykładzie tworzone są różne typy gier, jak gry na PC czy na konsole.
 
