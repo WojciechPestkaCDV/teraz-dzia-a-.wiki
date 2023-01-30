@@ -69,6 +69,13 @@ w pliku **ICategory** znajduje się interfejs **ICategory** definiuje dwie metod
 
 * GameCategory.cs zawierający klasę "GameCategory" z interfejsem "ICategory". Klasa ta reprezentuje kategorię produktów żywnościowych, składającą się z listy produktów. Zawiera ona metody wyświetlające produkty DisplayProducts(), usuwające produkty na podstawie indeksu RemoveProductAtIndex(Index index), oraz pozwalającą na pobranie produktu na podstawie indeksu GetProductFromAtIndex(Index index).
 
+4.8. Plik CustomerOrder.cs zawiera klasę "CustomerOrder" zawierającą metody i właściwości do zarządzania listą produktów. Klasa ma prywatną statyczną listę produktów typu IProduct, która jest inicjowana w statycznym konstruktorze. Klasa posiada metody takie jak "AddProduct", "TryRemoveProduct", "RemoveProduct" do dodawania i usuwania produktów z listy, metodę "DisplayOrder" wyświetlającą zawartość zamówienia oraz właściwości "Count" i "FinalPrice" zwracające liczbę produktów i cenę końcową zamówienia.
+
+4.9. Plik Items.cs zawiera "Items" zawierającą dwie właściwości "Electronics" i "Games" typu "ElectronicCategory" i "FoodCategory" odpowiednio. Klasa ta jest implementowana jako Singleton, czyli posiada tylko jedną instancję dostępną dla całego programu. Jest to osiągnięte za pomocą Lazy<Items> - które tworzy instancję tylko wtedy, gdy jest potrzebna, oraz metody GetInstance, która zwraca tą instancję.
+Konstruktor klasy jest prywatny, co uniemożliwia tworzenie nowych instancji spoza klasy.
+MockStock() jest metodą która jest wywołana tylko raz, przy pierwszym odwołaniu do instancji klasy.
+
+
 
 
 
